@@ -1,6 +1,7 @@
 meta:
   id: dolibarr-mcp
   name: Dolibarr MCP
+  stack: other   # Dolibarr module in PHP 8.1+, no framework
 language: en
 testing:
   own_harness: true
